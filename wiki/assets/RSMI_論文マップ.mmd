@@ -1,0 +1,118 @@
+flowchart LR
+    %% ==========================================
+    %% 1. 理論的源流（統計物理・情報理論・深層学習）
+    %% ==========================================
+    subgraph SG_ROOTS["1. 理論的源流（物理・情報理論・ML基盤）"]
+        direction TB
+        R_RG["<b>実空間繰り込み群 (Real-Space RG)</b><br/>Kadanoff (1966) / Wilson (1971)<br/>微視的自由度の粗視化と臨界現象・普遍性"]
+        R_IB["<b>情報ボトルネック理論 (IB)</b><br/>Tishby, Pereira, Bialek (1999)<br/>関連情報のみを残す非可逆圧縮の数理"]
+        R_CHIP["<b>非平衡チッピング・凝集模型</b><br/>Majumdar et al. (1998)<br/>Rajesh & Majumdar, PRE 63 (2001)<br/>質量輸送系における凝縮相転移（渋滞の原型）"]
+        R_MI["<b>深層相互情報量推定・離散緩和</b><br/>MINE: Belghazi et al. (ICML 2018)<br/>InfoNCE: Oord et al. (2018)<br/>Gumbel-Softmax: Jang et al. (ICLR 2017)"]
+    end
+
+    %% ==========================================
+    %% 2. RSMI / RSMI-NE コア理論の確立
+    %% ==========================================
+    subgraph SG_CORE["2. RSMI / RSMI-NE 中核理論（ETH Zurich）"]
+        direction TB
+        C_2018["<b>初代 RSMI 提唱</b><br/>Koch-Janusz & Ringel<br/><i>Nature Physics</i> 14, 578 (2018)<br/>arXiv:1704.06279<br/>バッファ領域Bを介した実空間MI最大化（RBM実装）"]
+        C_2021PRL["<b>RSMI-NE 基礎理論確立</b><br/>Gökmen, Ringel, Huber, Koch-Janusz<br/><i>Phys. Rev. Lett.</i> 127, 240603 (2021)<br/>arXiv:2101.11633<br/>対照学習×NNによる変分下界最大化と臨界指数抽出"]
+        C_THESIS["<b>体系化・決定版解説（博士論文）</b><br/>D. E. Gökmen (ETH Zurich, 2024)<br/><i>Real-Space RG as Lossy Compression</i><br/>基礎数理・実装・非平衡・非一様拡張を網羅"]
+    end
+
+    %% ==========================================
+    %% 3. 産業応用を可能にした2大拡張（重要文献）
+    %% ==========================================
+    subgraph SG_EXT["3. 2大理論拡張（非平衡輸送系・非一様グラフ）"]
+        direction TB
+        E_2021PRE["<b>【非平衡拡張】チッピング模型での相転移検知</b><br/>Gökmen, Ringel, Huber, Koch-Janusz<br/><i>Phys. Rev. E</i> 104, 064106 (2021) [Sec. IV]<br/>arXiv:2103.16887<br/>ハミルトニアン不要・配置データのみから凝縮（渋滞）相図を復元"]
+        E_2023ML["<b>【ML会議要約】対照学習による非一様グラフ粗視化</b><br/>Gökmen et al.<br/><i>NeurIPS 2023 Workshop (ML4PS)</i><br/>グラフ上の対照学習アルゴリズムとしての定式化"]
+        E_2024NC["<b>【非一様グラフ拡張】不規則系の圧縮理論</b><br/>Gökmen, Biswas, Huber, Ringel, Flicker, Koch-Janusz<br/><i>Nature Communications</i> 15, 10214 (2024)<br/>arXiv:2301.11934<br/>並進対称性不要・個別局所エンコーダ学習・急所構造の可視化"]
+    end
+
+    %% ==========================================
+    %% 4. 最新フロンティア（2025-2026 シカゴ大展開）
+    %% ==========================================
+    subgraph SG_FRONTIER["4. 実データ・動的環境フロンティア（UChicago 2025-2026）"]
+        direction TB
+        F_2025["<b>有限データサイズとグラフ対照学習の限界解析</b><br/>Khanna, Gökmen, Kondor, Vitelli<br/>arXiv:2509.01541 (2025)<br/>実稼働ログの必要サンプル数見積もりの理論指針"]
+        F_2026["<b>条件依存的な制御網の情報ブループリント抽出</b><br/>Gökmen et al. (Vitelli / Quake / Phillips)<br/>arXiv:2605.19071 (2026)<br/>稼働条件・環境変化に応じた情報伝達構造の動的再編解析"]
+    end
+
+    %% ==========================================
+    %% 5. OSS・データセット・周辺レイヤー知見
+    %% ==========================================
+    subgraph SG_OSS["5. OSS実装・周辺A2A技術リファレンス"]
+        direction TB
+        O_CODE["<b>公式OSSパッケージ rsmine</b><br/>GitHub: RSMI-NE/RSMI-NE (Apache-2.0)<br/>エッジCPU動作可能・粗視化学習モジュール<br/>＋ Figshare 非一様検証データ (2024)"]
+        O_DENSO["<b>社内先行知見（最適化・制御）</b><br/>情報粗視化 × 量子アニーリング<br/>AGV群制御での稼働率向上実績（80%→95%）"]
+        O_A2A["<b>A2A下位レイヤー関連研究</b><br/>・LAYER 2-3: Federated Knowledge × ベイズ推論<br/>・LAYER 1: D2D/AMRユーザ協調移動（名大 村瀬研知見等）"]
+    end
+
+    %% ==========================================
+    %% 6. 2027年度提案書：社会実装アーキテクチャ
+    %% ==========================================
+    subgraph SG_PROP["6. 2027年度提案：高信頼A2A『群ガードレール』実装"]
+        direction TB
+        P_STEP1["<b>Step 1：【予兆検知】臨界相転移の超早期捕捉</b><br/>バッファ減衰特性（指数減衰→べき乗則 α）の監視<br/>ファントム・ジャム／チョコ停連鎖の事前検知"]
+        P_STEP2["<b>Step 2：【原因探索】構造的急所の自律特定</b><br/>局所エンコーダ重みの逆解析による説明責任（Accountability）<br/>合流・分岐・交差点の真のボトルネック可視化"]
+        P_STEP3["<b>Step 3：【自律調停】縮約グラフ×最適化ソルバー</b><br/>有効スーパーノードへの次元圧縮＋イジングマシン/数理最適化<br/>局所迂回・投入順序調整によるリアルタイム破綻回避"]
+        P_FIELD["<b>実証・事業展開フィールド</b><br/>Phase 1-3: スマートファクトリー（AMR搬送網・混流ライン）<br/>Phase 4: モビリティ空間（群協調型SDV / V2X）"]
+    end
+
+    %% ==========================================
+    %% エッジ（知識・理論の継承と応用関係）
+    %% ==========================================
+    R_RG -->|"情報理論的再定式化"| C_2018
+    R_IB -->|"粗視化＝非可逆圧縮"| C_2018
+    C_2018 -->|"RBMから深層NNへ刷新"| C_2021PRL
+    R_MI -->|"変分下界・微分可能離散層"| C_2021PRL
+
+    C_2021PRL -->|"詳細釣り合い不要の実証"| E_2021PRE
+    R_CHIP -->|"ベンチマーク物理系"| E_2021PRE
+
+    C_2021PRL -->|"並進対称性の撤廃"| E_2023ML
+    R_IB -->|"局所ごとの最適圧縮"| E_2024NC
+    E_2023ML -->|"完全理論化・準結晶/ランダムグラフ実証"| E_2024NC
+
+    C_2021PRL -.->|"総括"| C_THESIS
+    E_2021PRE -.->|"総括"| C_THESIS
+    E_2024NC -.->|"総括"| C_THESIS
+
+    C_2021PRL -->|"実装公開"| O_CODE
+    E_2024NC -->|"データ・拡張実装"| O_CODE
+
+    E_2024NC -->|"有限サンプル理論"| F_2025
+    E_2024NC -->|"動的ネットワーク解析"| F_2026
+
+    %% 提案書への接続
+    E_2021PRE ==>|"ブラックボックス輸送系の渋滞検知原理"| P_STEP1
+    C_2021PRL ==>|"長距離相関スケーリング則"| P_STEP1
+    E_2024NC ==>|"不規則レイアウト対応・急所ノード抽出"| P_STEP2
+    E_2024NC ==>|"有効スーパーノードへの情報保持縮約"| P_STEP3
+    O_CODE ==>|"Phase 1-2 エッジCPU実装基盤"| P_STEP1
+    F_2025 -.->|"Phase 1 過去ログ必要量の検証指針"| P_STEP1
+    F_2026 -.->|"品種切替・動的トポロジー変化への追従"| P_STEP2
+    O_DENSO ==>|"ハイブリッド接続"| P_STEP3
+
+    P_STEP1 --> P_STEP2
+    P_STEP2 --> P_STEP3
+    P_STEP3 --> P_FIELD
+    O_A2A ==>|"Phase 4 フルスタック統合（LAYER 1-3連携）"| P_FIELD
+
+    %% ==========================================
+    %% スタイリング（カオスマップ配色）
+    %% ==========================================
+    classDef roots fill:#eef2f7,stroke:#5b708b,stroke-width:1.5px,color:#1e293b;
+    classDef core fill:#e0e7ff,stroke:#4338ca,stroke-width:2px,color:#1e1b4b;
+    classDef ext fill:#ffedd5,stroke:#c2410c,stroke-width:2.5px,color:#431407;
+    classDef frontier fill:#dcfce7,stroke:#15803d,stroke-width:1.5px,color:#14532d;
+    classDef oss fill:#e0f2fe,stroke:#0369a1,stroke-width:1.5px,color:#0c4a6e;
+    classDef prop fill:#fef3c7,stroke:#b45309,stroke-width:2.5px,color:#451a03;
+
+    class R_RG,R_IB,R_CHIP,R_MI roots;
+    class C_2018,C_2021PRL,C_THESIS core;
+    class E_2021PRE,E_2023ML,E_2024NC ext;
+    class F_2025,F_2026 frontier;
+    class O_CODE,O_DENSO,O_A2A oss;
+    class P_STEP1,P_STEP2,P_STEP3,P_FIELD prop;
