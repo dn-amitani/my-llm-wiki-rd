@@ -162,7 +162,7 @@ RSMI-NEが群ガードレールのシード技術になりうると考える理�
 3. **ブラックボックス耐性（A2A環境への適合）：** エージェントの内部ロジックや目的関数を知る必要がなく、外部から観測できる物理量（位置、待ち時間、流量、通信遅延など）の時空間データのみから、群全体の秩序状態を数学的に評価できる。この性質は1.の普遍性に裏付けられている。
 4. **基礎理論の拡張の進展：** RSMIは当初、熱平衡かつ並進対称な格子系を前提としていた [4]。その後、ニューラル推定化 [5] を経て、次の2方向への拡張で有効性が理論的に実証されている。
    * **非平衡輸送系への拡張：** チッピング模型における凝縮相転移（渋滞の原型）の検出 [6]
-   * **非一様系への拡張：** 並進対称性を持たない準結晶・ランダムグラフへの適用 [9]（[[papers/Gokmen_2024_CompressionTheoryInhomogeneous]]）
+   * **非一様系への拡張：** 並進対称性を持たない準結晶・ランダムグラフへの適用 [9]（[[Gokmen_2024_CompressionTheoryInhomogeneous]]）
 
    いずれも、非平衡かつ不規則なネットワークである工場・物流・モビリティ系への適用可能性を示唆する。
 
@@ -321,7 +321,7 @@ RSMI-NEをLAYER 4（ガバナンス層）の中心技術に置き、アルゴリ
    - arXiv: https://arxiv.org/abs/1611.01144
 9. **RSMIの非一様系への拡張 (Nature Communications, 2024):** Gökmen, D. E., Biswas, S., Huber, S. D., Ringel, Z., Flicker, F., & Koch-Janusz, M. "Compression theory for inhomogeneous systems." *Nature Communications*, 15, 10214.
    - DOI: https://doi.org/10.1038/s41467-024-54341-8
-   - Wiki: [[papers/Gokmen_2024_CompressionTheoryInhomogeneous]]
+   - Wiki: [[Gokmen_2024_CompressionTheoryInhomogeneous]]
 10. **MINE 原論文 (ICML, 2018):** Belghazi, M. I., Baratin, A., Rajeshwar, S., Ozair, S., Bengio, Y., Courville, A., & Hjelm, D. "Mutual Information Neural Estimation." *Proceedings of the 35th International Conference on Machine Learning (PMLR)*, 80, 531–540.
     - PMLR: https://proceedings.mlr.press/v80/belghazi18a.html
     - arXiv: https://arxiv.org/abs/1801.04062
@@ -348,3 +348,4 @@ RSMI-NEをLAYER 4（ガバナンス層）の中心技術に置き、アルゴリ
 
 ## 関連
 - [[entities/多数台AMR-Simulator.md]]
+- [[wiki\assets\RSMI_論文マップ.mmd]]
