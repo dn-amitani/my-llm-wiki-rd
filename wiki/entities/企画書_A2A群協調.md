@@ -315,6 +315,7 @@ RSMI-NEをLAYER 4（ガバナンス層）の中心技術に置き、アルゴリ
    - DOI: https://doi.org/10.1103/PhysRevLett.127.240603
 6. **RSMI-NE 詳細論文 (PRE, 2021):** Gökmen, D. E., Ringel, Z., Huber, S. D., & Koch-Janusz, M. "Symmetries and phase diagrams with real-space mutual information neural estimation." *Physical Review E*, 104(6), 064106.
    - DOI: https://doi.org/10.1103/PhysRevE.104.064106
+   - arxiv: https://arxiv.org/abs/2103.16887
 7. **InfoNCE / CPC 原論文 (2018):** van den Oord, A., Li, Y., & Vinyals, O. "Representation Learning with Contrastive Predictive Coding."
    - arXiv: https://arxiv.org/abs/1807.03748
 8. **Gumbel-Softmax 原論文 (ICLR, 2017):** Jang, E., Gu, S., & Poole, B. "Categorical Reparameterization with Gumbel-Softmax."
@@ -349,3 +350,4 @@ RSMI-NEをLAYER 4（ガバナンス層）の中心技術に置き、アルゴリ
 ## 関連
 - [[entities/多数台AMR-Simulator.md]]
 - [[wiki\assets\RSMI_論文マップ.mmd]]
+- [[entities/RSME-NE_vs_NeuralRG.md|RSMI-NEとNeuralRGの比較]] — RSMI-NEとNeuralRGの手法・適用範囲の違いと、群ガードレールへの応用可能性を整理。
