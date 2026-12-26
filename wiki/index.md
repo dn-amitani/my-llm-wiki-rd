@@ -16,3 +16,5 @@ date: 2026-12-26
 ## Papers
 
 - [[papers/Gokmen_2024_CompressionTheoryInhomogeneous|Compression theory for inhomogeneous systems]] - Gökmen et al. (2024, Nature Communications) 非一様グラフ上の系にRSMI圧縮理論を拡張し、関連自由度の抽出を示す。
+- [[papers/Gokmen_2021_SymmetriesPhaseDiagramsRSMINE|Symmetries and phase diagrams with RSMI-NE]] - Gökmen et al. (2021, Physical Review E) RSMI-NEアルゴリズムを詳述し、相図・秩序変数・（創発）対称性の抽出と非平衡模型への適用を示す。
+- [[papers/Li_2018_NeuralNetworkRenormalizationGroup|Neural Network Renormalization Group]] - Li & Wang (2018, Physical Review Letters) 正規化フローをMERA型に積んだ可逆生成モデルによる変分RG（NeuralRG）を提案。

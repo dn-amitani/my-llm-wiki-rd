@@ -100,5 +100,5 @@ NeuralRGは「情報を保存する可逆なRG」でサンプリングと自由�
 
 ## 参考論文
 
-- Li, S.-H. & Wang, L. “Neural Network Renormalization Group.” *Physical Review Letters*, 121, 260601 (2018). [arXiv:1802.02840](https://arxiv.org/abs/1802.02840). DOI: [10.1103/PhysRevLett.121.260601](https://doi.org/10.1103/PhysRevLett.121.260601)
-- Gökmen, D. E., Ringel, Z., Huber, S. D. & Koch-Janusz, M. “Symmetries and phase diagrams with real-space mutual information neural estimation.” *Physical Review E*, 104, 064106 (2021). [arXiv:2103.16887](https://arxiv.org/abs/2103.16887). DOI: [10.1103/PhysRevE.104.064106](https://doi.org/10.1103/PhysRevE.104.064106)
+- Li, S.-H. & Wang, L. “Neural Network Renormalization Group.” *Physical Review Letters*, 121, 260601 (2018). [arXiv:1802.02840](https://arxiv.org/abs/1802.02840). DOI: [10.1103/PhysRevLett.121.260601](https://doi.org/10.1103/PhysRevLett.121.260601) → [[papers/Li_2018_NeuralNetworkRenormalizationGroup]]
+- Gökmen, D. E., Ringel, Z., Huber, S. D. & Koch-Janusz, M. “Symmetries and phase diagrams with real-space mutual information neural estimation.” *Physical Review E*, 104, 064106 (2021). [arXiv:2103.16887](https://arxiv.org/abs/2103.16887). DOI: [10.1103/PhysRevE.104.064106](https://doi.org/10.1103/PhysRevE.104.064106) → [[papers/Gokmen_2021_SymmetriesPhaseDiagramsRSMINE]]
