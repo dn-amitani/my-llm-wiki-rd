@@ -350,4 +350,4 @@ RSMI-NEをLAYER 4（ガバナンス層）の中心技術に置き、アルゴリ
 ## 関連
 - [[entities/多数台AMR-Simulator.md]]
 - [[wiki\assets\RSMI_論文マップ.mmd]]
-- [[entities/RSME-NE_vs_NeuralRG.md|RSMI-NEとNeuralRGの比較]] — RSMI-NEとNeuralRGの手法・適用範囲の違いと、群ガードレールへの応用可能性を整理。
+- [[concepts/RSMI-NE_vs_NeuralRG|RSMI-NEとNeuralRGの比較]] — RSMI-NEとNeuralRGの手法・適用範囲の違いと、群ガードレールへの応用可能性を整理。

@@ -8,7 +8,7 @@ venue: Physical Review Letters
 year: 2018
 url: https://doi.org/10.1103/PhysRevLett.121.260601
 status: 斜め読み
-related: ["[[entities/RSME-NE_vs_NeuralRG]]", "[[papers/Gokmen_2021_SymmetriesPhaseDiagramsRSMINE]]"]
+related: ["[[concepts/RSMI-NE_vs_NeuralRG]]", "[[papers/Gokmen_2021_SymmetriesPhaseDiagramsRSMINE]]"]
 ---
 
 # Neural Network Renormalization Group（NeuralRG）
@@ -24,4 +24,4 @@ related: ["[[entities/RSME-NE_vs_NeuralRG]]", "[[papers/Gokmen_2021_SymmetriesPh
 ## 一言でいうと
 MERA 型の階層構造に正規化フロー（Real NVP の bijector：disentangler と decimator）を積み重ねた可逆生成モデルで、物理変数から相互情報量の小さい潜在変数への変換を「繰り込み群（RG）フロー」として学習する変分 RG 手法 **NeuralRG** を提案した。厳密で扱いやすい尤度を持ち、確率密度蒸留（自由エネルギーの変分上界）で学習でき、2D Ising 模型で互いに独立な集団変数の同定と、潜在空間でのハイブリッドモンテカルロによるサンプリング加速を示した。
 
-関連: [[papers/Gokmen_2021_SymmetriesPhaseDiagramsRSMINE]]（比較: [[entities/RSME-NE_vs_NeuralRG]]）
+関連: [[papers/Gokmen_2021_SymmetriesPhaseDiagramsRSMINE]]（比較: [[concepts/RSMI-NE_vs_NeuralRG]]）
