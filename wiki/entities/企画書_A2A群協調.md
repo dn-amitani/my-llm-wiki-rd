@@ -9,7 +9,7 @@ date: 2026-12-17
 
 **対象領域：** スマートファクトリー推進・次世代生産技術・モビリティシステム（SDV／V2X）
 
-※ 略語・記号は付録A、参考文献は付録Bを参照。
+※ 略語・記号は付録A、参考文献は [[entities/関連論文リスト]] を参照。
 
 ---
 
@@ -300,52 +300,9 @@ RSMI-NEをLAYER 4（ガバナンス層）の中心技術に置き、アルゴリ
 
 ---
 
-## 付録B：参考文献
+## 参考文献
 
-1. **バッファ付き生産ラインのブロッキング・スターベーション回避 (EJOR, 2010):** Konishi, K. "A tuning strategy to avoid blocking and starving in a buffered production line." *European Journal of Operational Research*, 200(2), 616–620.
-   - DOI: https://doi.org/10.1016/j.ejor.2009.01.032
-2. **ボトルネックのない渋滞の実験的検証 (New J. Phys., 2008):** Sugiyama, Y., Fukui, M., Kikuchi, M., Hasebe, K., Nakayama, A., Nishinari, K., Tadaki, S., & Yukawa, S. "Traffic jams without bottlenecks—experimental evidence for the physical mechanism of the formation of a jam." *New Journal of Physics*, 10(3), 033001.
-   - DOI: https://doi.org/10.1088/1367-2630/10/3/033001
-3. **ブルウィップ効果 (Management Science, 1997):** Lee, H. L., Padmanabhan, V., & Whang, S. "Information Distortion in a Supply Chain: The Bullwhip Effect." *Management Science*, 43(4), 546–558.
-   - DOI: https://doi.org/10.1287/mnsc.43.4.546
-4. **初代RSMI 原論文 (Nature Physics, 2018):** Koch-Janusz, M., & Ringel, Z. "Mutual information, neural networks and the renormalization group." *Nature Physics*, 14(6), 578–582.
-   - DOI: https://doi.org/10.1038/s41567-018-0081-4
-   - arXiv: https://arxiv.org/abs/1704.06279
-5. **RSMI-NE 原論文 (PRL, 2021):** Gökmen, D. E., Ringel, Z., Huber, S. D., & Koch-Janusz, M. "Statistical Physics through the Lens of Real-Space Mutual Information." *Physical Review Letters*, 127(24), 240603.
-   - DOI: https://doi.org/10.1103/PhysRevLett.127.240603
-6. **RSMI-NE 詳細論文 (PRE, 2021):** Gökmen, D. E., Ringel, Z., Huber, S. D., & Koch-Janusz, M. "Symmetries and phase diagrams with real-space mutual information neural estimation." *Physical Review E*, 104(6), 064106.
-   - DOI: https://doi.org/10.1103/PhysRevE.104.064106
-   - arxiv: https://arxiv.org/abs/2103.16887
-7. **InfoNCE / CPC 原論文 (2018):** van den Oord, A., Li, Y., & Vinyals, O. "Representation Learning with Contrastive Predictive Coding."
-   - arXiv: https://arxiv.org/abs/1807.03748
-8. **Gumbel-Softmax 原論文 (ICLR, 2017):** Jang, E., Gu, S., & Poole, B. "Categorical Reparameterization with Gumbel-Softmax."
-   - arXiv: https://arxiv.org/abs/1611.01144
-9. **RSMIの非一様系への拡張 (Nature Communications, 2024):** Gökmen, D. E., Biswas, S., Huber, S. D., Ringel, Z., Flicker, F., & Koch-Janusz, M. "Compression theory for inhomogeneous systems." *Nature Communications*, 15, 10214.
-   - DOI: https://doi.org/10.1038/s41467-024-54341-8
-   - Wiki: [[Gokmen_2024_CompressionTheoryInhomogeneous]]
-10. **MINE 原論文 (ICML, 2018):** Belghazi, M. I., Baratin, A., Rajeshwar, S., Ozair, S., Bengio, Y., Courville, A., & Hjelm, D. "Mutual Information Neural Estimation." *Proceedings of the 35th International Conference on Machine Learning (PMLR)*, 80, 531–540.
-    - PMLR: https://proceedings.mlr.press/v80/belghazi18a.html
-    - arXiv: https://arxiv.org/abs/1801.04062
-11. **Deep Variational Information Bottleneck (ICLR, 2017):** Alemi, A. A., Fischer, I., Dillon, J. V., & Murphy, K. "Deep Variational Information Bottleneck."
-    - arXiv: https://arxiv.org/abs/1612.00410
-12. **設備保全（PHM）・異常検知におけるMINEベースの微分可能特徴選択（Differentiable MRMR等）:**
-    - Google Scholar 検索: https://scholar.google.com/scholar?q=%22Mutual+Information+Neural+Estimation%22+%22feature+selection%22+fault+diagnosis+OR+anomaly+detection
-13. **クロス設備故障診断における相互情報量ドメイン適応:**
-    - Google Scholar 検索: https://scholar.google.com/scholar?q=%22Mutual+Information+Neural+Estimation%22+%22domain+adaptation%22+%22fault+diagnosis%22
-14. **自動運転の経路計画におけるMINE正則化グラフ表現学習:**
-    - Google Scholar 検索: https://scholar.google.com/scholar?q=%22Mutual+Information+Neural+Estimation%22+trajectory+planning+autonomous+driving+graph
-15. **模倣学習におけるPMI・MINEを用いた運転スタイル分離 (ICLR, 2025):**
-    - OpenReview (ICLR 2025): https://openreview.net/group?id=ICLR.cc/2025/Conference
-    - Google Scholar 検索: https://scholar.google.com/scholar?q=%22pointwise+mutual+information%22+MINE+%22imitation+learning%22+driving
-16. **測位ノイズに頑健な相互情報量ベース軌跡予測（NATRA）(ICCV, 2025):**
-    - CVF Open Access: https://openaccess.thecvf.com/
-    - Google Scholar 検索: https://scholar.google.com/scholar?q=NATRA+trajectory+prediction+%22mutual+information%22+noise
-17. **複雑ネットワークにおける相互情報量最大化グラフ粗視化 (Zhang et al., *J. Phys. Complexity*, 2025):**
-    - Journal Portal (*Journal of Physics: Complexity*): https://iopscience.iop.org/journal/2632-072X
-    - Google Scholar 検索: https://scholar.google.com/scholar?q=mutual+information+coarse-graining+complex+networks+random+walk+Zhang+2025
-18. **RSMI-NE 公式Pythonパッケージ（`rsmine`）:**
-    - GitHub: https://github.com/RSMI-NE/RSMI-NE
-    - PyPI: https://pypi.org/project/rsmine/
+文献番号と参考リンクは [[entities/関連論文リスト]] を参照。
 
 ## 関連
 - [[entities/多数台AMR-Simulator.md]]

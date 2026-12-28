@@ -13,3 +13,5 @@
 ## [2026-12-27] update | wiki/entities/企画書_A2A群協調.md
 ## [2026-12-27] update | wiki/papers/Gokmen_2021_SymmetriesPhaseDiagramsRSMINE.md
 ## [2026-12-27] update | wiki/papers/Li_2018_NeuralNetworkRenormalizationGroup.md
+## [2026-12-28] split | wiki/entities/企画書_A2A群協調.md → wiki/entities/関連論文リスト.md
+## [2026-12-28] update | wiki/index.md
